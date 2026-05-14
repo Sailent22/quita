@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(31, 27, 27)   
+}
+
+h1 {
+    color:#ffffff   
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+}
+
+.uno {
+    height: 200px;
+    background-color: rgb(36, 134, 245);
+    border: 2px solid rgb(0, 0, 0);
+    
+}
+.dos {
+    height: 200px;
+    background-color:rgb(6, 4, 102);
+    border: 2px solid #000000
+}
+
+.tres {
+    height: 200px;
+    background-color: rgb(30, 169, 250);
+    border: 2px solid #000000
+}
+
+.caja1 {
+    height: 700px;
+    background-color: rgb(36, 134, 245);
+    border: 2px solid #080808;    
+}
+
+#cabecera {
+    margin: 20px 0px 20px 0px;
+    border: #000000 dashed 2px;
+    padding: 20px;
+}
